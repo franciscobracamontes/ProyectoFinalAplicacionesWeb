@@ -93,7 +93,7 @@ Las consultas a la base de datos utilizan `PreparedStatement` para evitar la con
 
 ## Ejecución
 
-1. Crear la base de datos ejecutando `database/ProyectoFinalCitas.sql` en SQL Server.
+1. Crear la base de datos ejecutando `ProyectoFinalCitas.sql` en SQL Server.
 2. Configurar la conexión en `ConexionBD.java`.
 3. Compilar el proyecto con Maven.
 4. Desplegarlo en Apache Tomcat 10.
