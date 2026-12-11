@@ -45,9 +45,15 @@ La base de datos utilizada se llama:
 
 `ProyectoFinalCitas`
 
-El script de creación se encuentra en:
+El repositorio incluye dos archivos SQL:
 
-`database/ProyectoFinalCitas.sql`
+`ProyectoFinalCitas.sql`
+
+Este archivo crea la base de datos, las tablas, relaciones y datos iniciales necesarios para ejecutar el sistema.
+
+`CrearUsuarioProyecto.sql`
+
+Este archivo crea el login de SQL Server `proyecto_app`, lo relaciona con la base de datos `ProyectoFinalCitas` y le asigna permisos de lectura y escritura.
 
 Las principales tablas son:
 
@@ -60,7 +66,7 @@ Las principales tablas son:
 
 El modelo incluye relaciones uno a muchos y muchos a muchos.
 
-## Usuario de prueba
+## Usuario de prueba de la aplicación
 
 Usuario:
 
@@ -69,6 +75,22 @@ Usuario:
 Contraseña:
 
 `admin123`
+
+## Conexión a SQL Server
+
+La aplicación utiliza el siguiente usuario de SQL Server:
+
+Usuario:
+
+`proyecto_app`
+
+Contraseña:
+
+`ProyectoApp123!`
+
+Este usuario se crea ejecutando el archivo:
+
+`CrearUsuarioProyecto.sql`
 
 ## API REST
 
@@ -93,12 +115,14 @@ Las consultas a la base de datos utilizan `PreparedStatement` para evitar la con
 
 ## Ejecución
 
-1. Crear la base de datos ejecutando `ProyectoFinalCitas.sql` en SQL Server.
-2. Configurar la conexión en `ConexionBD.java`.
-3. Compilar el proyecto con Maven.
-4. Desplegarlo en Apache Tomcat 10.
-5. Abrir la aplicación en el navegador.
-6. Iniciar sesión con el usuario de prueba.
+1. Abrir SQL Server Management Studio.
+2. Ejecutar `ProyectoFinalCitas.sql` para crear la base de datos, tablas, relaciones y datos iniciales.
+3. Ejecutar `CrearUsuarioProyecto.sql` para crear el usuario de SQL Server utilizado por la aplicación.
+4. Verificar la configuración de conexión en `ConexionBD.java`.
+5. Compilar el proyecto con Maven.
+6. Desplegarlo en Apache Tomcat 10.
+7. Abrir la aplicación en el navegador.
+8. Iniciar sesión con el usuario de prueba `admin` y contraseña `admin123`.
 
 ## Autor
 
